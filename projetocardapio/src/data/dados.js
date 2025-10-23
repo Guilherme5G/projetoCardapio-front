@@ -4,7 +4,7 @@ const menu = [
         titulo:"Jogo-1",
         categoria:"acao",
         preco:200.00,
-        img:"/src/assets/img.jpg",
+        img:"./src/assets/img.jpg",
         descricao:"Detalhes Jogo 1"
     },
     {
