@@ -1,8 +1,11 @@
-import React from 'react'
 
-const Menu = () => {
+const Menu = ({items}) => {
   return (
-    <div>Menu</div>
+    <div>
+      {items.map((item)=>(
+        <MenuItem key={item} {...item}/>
+      ))}
+    </div>
   )
 }
 
