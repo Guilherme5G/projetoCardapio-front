@@ -1,7 +1,17 @@
-
-const MenuItem = () => {
+//destruct - vai acessar os dados em outro local 
+const MenuItem = ({titulo,preco,img,descricao}) => {
   return (
-    <div>MenuItem</div>
+    <article>
+      <img src={img} alt={titulo}/>
+      <div>
+        <header>
+          <h1>{titulo}</h1>
+          {/*toFixed pega duas casas depois da virgula*/}
+          <p>R$ {preco.toFixed(2)}</p>
+        </header>
+        <p>{descricao}</p>
+      </div>
+    </article>
   )
 }
 
